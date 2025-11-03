@@ -1,0 +1,10 @@
+(version 1)
+
+(rule electrode_to_zone
+    (constraint clearance (min 0.4mm))
+    (condition "A.Type == 'Zone' && B.NetClass == 'Electrode'"))
+
+(rule noisy_to_electrode
+    (constraint clearance (min 1mm))
+    (condition "A.NetClass == 'Electrode' && B.NetClass == 'Noisy'"))
+

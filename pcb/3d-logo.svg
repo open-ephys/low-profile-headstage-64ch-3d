@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   sodipodi:docname="3d-logo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.95944865"
+     inkscape:cx="396.58193"
+     inkscape:cy="561.25984"
+     inkscape:window-width="2240"
+     inkscape:window-height="1294"
+     inkscape:window-x="3829"
+     inkscape:window-y="757"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g27"
+       style="display:inline;stroke-width:4;stroke-dasharray:none"
+       transform="matrix(0.26458333,0,0,0.26458333,50.261131,-43.771096)">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 116.03667,607.35538 v -51.36846 h 51.36846 v 51.36846 z"
+         id="path23" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+         d="m 132.27247,539.43408 h 51.36846 v 51.36846"
+         id="path23-6"
+         sodipodi:nodetypes="ccc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-dasharray:none"
+         d="m 116.03667,555.98692 16.2358,-16.55284"
+         id="path26" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-dasharray:none"
+         d="m 167.40513,607.35538 16.2358,-16.55284"
+         id="path27" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-dasharray:none"
+         d="m 167.40513,555.98692 16.2358,-16.55284"
+         id="path25" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:9.87777px;font-family:'Lucida Sans Typewriter';-inkscape-font-specification:'Lucida Sans Typewriter';text-align:center;letter-spacing:0.260551px;text-anchor:middle;display:inline;fill:#000000;stroke-width:1.61678;stroke-linecap:round"
+       x="87.645866"
+       y="113.07458"
+       id="text22"><tspan
+         sodipodi:role="line"
+         id="tspan22"
+         x="87.776138"
+         y="113.07458"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:9.87777px;font-family:Carlito;-inkscape-font-specification:'Carlito Bold';letter-spacing:0.260551px;stroke-width:1.61678">3d</tspan></text>
+  </g>
+</svg>
