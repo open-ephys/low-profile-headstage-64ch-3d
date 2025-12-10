@@ -6906,7 +6906,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C17168"
+		(property "LCSC" "C60485"
 			(at 107.95 143.51 90)
 			(effects
 				(font
@@ -6917,6 +6917,33 @@
 		)
 		(property "Type" "SMD"
 			(at 107.95 143.51 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0402JR-070RL"
+			(at 107.95 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "RESISTOR:   SMD 0402 0Ω 1A   [RC0402JR-070RL] [SMD]"
+			(at 107.95 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS PN" "OEPS020001"
+			(at 107.95 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7061,7 +7088,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "-"
 			(at 107.95 176.53 0)
 			(effects
 				(font
@@ -7136,7 +7163,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "-"
 			(at 152.4 69.85 0)
 			(effects
 				(font
@@ -7155,6 +7182,24 @@
 			)
 		)
 		(property "Type" "SMD"
+			(at 152.4 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "CONNECTOR:   OMNETICS NANO PLUG/SOCKET VERTICAL 12POS (OEPS H02 012)   [A79622-001] [SMD]"
+			(at 152.4 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS PN" "OEPS070067"
 			(at 152.4 69.85 0)
 			(effects
 				(font
@@ -7460,7 +7505,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "-"
 			(at 107.95 134.62 0)
 			(effects
 				(font
@@ -7748,7 +7793,7 @@
 		(at 162.56 247.65 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -7798,7 +7843,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "-"
 			(at 162.56 247.65 0)
 			(effects
 				(font
@@ -8009,6 +8054,22 @@
 				(hide yes)
 			)
 		)
+		(property "OEPS Description" "-"
+			(at 133.35 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "OEPS PN" "-"
+			(at 133.35 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c1374337-f4a7-4135-8c51-60a5135e5b54")
 		)
@@ -8083,7 +8144,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2692097 "
+		(property "LCSC" "C2692097"
 			(at 151.13 153.67 0)
 			(effects
 				(font
@@ -8102,6 +8163,24 @@
 			)
 		)
 		(property "Type" "SMD"
+			(at 151.13 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "CONNECTOR:   HIROSE PLUG 70POS GOLD (OEPS M01 055)   [DF40C-70DP-0.4V(51)] [SMD]"
+			(at 151.13 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS PN" "OEPS070068"
 			(at 151.13 153.67 0)
 			(effects
 				(font
