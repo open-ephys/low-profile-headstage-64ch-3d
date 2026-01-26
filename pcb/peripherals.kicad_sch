@@ -1933,6 +1933,15 @@
 				(hide yes)
 			)
 		)
+		(property "OEPS Description" "IC:   IMU ACCEL/GYRO/MAG I2C 28LGA (OEPS J05 028)   [BNO055] [28-LGA]"
+			(at 99.06 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "ebb56cdf-fac8-4d63-922b-0fc6b2511d78")
 		)
@@ -2353,7 +2362,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C4109"
+		(property "LCSC" "C413086 "
 			(at 69.85 176.53 0)
 			(effects
 				(font
@@ -2363,6 +2372,33 @@
 			)
 		)
 		(property "Type" "SMD"
+			(at 69.85 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ERJ-2RKF2001X"
+			(at 69.85 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "RESISTOR:   SMD 0402 2kΩ ±1% 0.100W   [ERJ-2RKF2001X] [SMD]"
+			(at 69.85 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS PN" "OEPS020007"
 			(at 69.85 176.53 0)
 			(effects
 				(font
@@ -2450,7 +2486,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C4109"
+		(property "LCSC" "C413086 "
 			(at 59.69 176.53 0)
 			(effects
 				(font
@@ -2460,6 +2496,33 @@
 			)
 		)
 		(property "Type" "SMD"
+			(at 59.69 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ERJ-2RKF2001X"
+			(at 59.69 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "RESISTOR:   SMD 0402 2kΩ ±1% 0.100W   [ERJ-2RKF2001X] [SMD]"
+			(at 59.69 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS PN" "OEPS020007"
 			(at 59.69 176.53 0)
 			(effects
 				(font
@@ -2697,7 +2760,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEPS PN" "OEPS010035"
+		(property "OEPS PN" "OEPS010050"
 			(at 119.38 190.5 0)
 			(effects
 				(font
@@ -2706,7 +2769,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05A104KA5NNNC"
+		(property "MPN" "C1005X7R1E104K050BB"
 			(at 119.38 190.5 0)
 			(effects
 				(font
@@ -2733,7 +2796,16 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C100072"
+		(property "LCSC" "C3902402"
+			(at 119.38 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "CAPACITOR:   SMD CER 0402 100nF 25V ±10% X7R (OEPS H02 001)   [C1005X7R1E104K050BB] [SMD]"
 			(at 119.38 190.5 0)
 			(effects
 				(font
@@ -2876,7 +2948,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2061386"
+		(property "LCSC" "C611902"
 			(at 91.44 189.23 0)
 			(effects
 				(font
@@ -2895,6 +2967,24 @@
 			)
 		)
 		(property "MPN" "24CW640T-I/CS0668"
+			(at 91.44 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "IC:   EEPROM 64KBIT I2C   [24CW640T-I/CS0668] [4-XFBGA]"
+			(at 91.44 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS PN" "OEPS080148"
 			(at 91.44 189.23 0)
 			(effects
 				(font
@@ -3334,7 +3424,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEPS PN" "OEPS010035"
+		(property "OEPS PN" "OEPS010050"
 			(at 129.54 101.6 0)
 			(effects
 				(font
@@ -3343,7 +3433,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05A104KA5NNNC"
+		(property "MPN" "C1005X7R1E104K050BB"
 			(at 129.54 101.6 0)
 			(effects
 				(font
@@ -3370,7 +3460,16 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C100072"
+		(property "LCSC" "C3902402"
+			(at 129.54 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "CAPACITOR:   SMD CER 0402 100nF 25V ±10% X7R (OEPS H02 001)   [C1005X7R1E104K050BB] [SMD]"
 			(at 129.54 101.6 0)
 			(effects
 				(font
@@ -3541,7 +3640,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEPS PN" "OEPS010035"
+		(property "OEPS PN" "OEPS010050"
 			(at 119.38 135.89 0)
 			(effects
 				(font
@@ -3550,7 +3649,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05A104KA5NNNC"
+		(property "MPN" "C1005X7R1E104K050BB"
 			(at 119.38 135.89 0)
 			(effects
 				(font
@@ -3577,7 +3676,16 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C100072"
+		(property "LCSC" "C3902402"
+			(at 119.38 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "CAPACITOR:   SMD CER 0402 100nF 25V ±10% X7R (OEPS H02 001)   [C1005X7R1E104K050BB] [SMD]"
 			(at 119.38 135.89 0)
 			(effects
 				(font
@@ -3682,7 +3790,7 @@
 				(hide yes)
 			)
 		)
-		(property "OEPS PN" "OEPS010035"
+		(property "OEPS PN" "OEPS010050"
 			(at 57.15 101.6 0)
 			(effects
 				(font
@@ -3691,7 +3799,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05A104KA5NNNC"
+		(property "MPN" "C1005X7R1E104K050BB"
 			(at 57.15 101.6 0)
 			(effects
 				(font
@@ -3718,7 +3826,16 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C100072"
+		(property "LCSC" "C3902402"
+			(at 57.15 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "OEPS Description" "CAPACITOR:   SMD CER 0402 100nF 25V ±10% X7R (OEPS H02 001)   [C1005X7R1E104K050BB] [SMD]"
 			(at 57.15 101.6 0)
 			(effects
 				(font
