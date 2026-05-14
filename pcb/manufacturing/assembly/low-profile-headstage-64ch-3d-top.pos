@@ -1,0 +1,41 @@
+### Footprint positions - created on 2026-05-14T21:48:21 ###
+### Printed by KiCad version 10.0.1
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                 Package                                 PosX       PosY       Rot  Side
+C1        10uF                C_0603_1608Metric                    15.7198    19.4942    0.0000  top
+C2        10uF                C_0603_1608Metric                    15.7198    20.9642    0.0000  top
+C3        10uF                C_0603_1608Metric                    12.6118    20.7642    0.0000  top
+C4        10uF                C_0603_1608Metric                    14.6547    25.2160  180.0000  top
+C5        10uF                C_0603_1608Metric                    13.3550    22.9667  -90.0000  top
+C6        10uF                C_0603_1608Metric                    15.7198    18.0242    0.0000  top
+C7        4.7uF               C_0402_1005Metric                    11.8788    19.0702  -90.0000  top
+C8        4.7uF               C_0402_1005Metric                    16.8848    26.9432  180.0000  top
+C9        10uF                C_0603_1608Metric                    13.2218    16.6112  -90.0000  top
+C10       10uF                C_0603_1608Metric                    27.8868    20.4782   90.0000  top
+C11       0.1uF               C_0402_1005Metric                    17.1588    13.1100   90.0000  top
+C13       0.1uF               C_0402_1005Metric                    25.2700    16.3800  180.0000  top
+C14       0.1uF               C_0402_1005Metric                    24.9568    23.3312  180.0000  top
+C15       0.1uF               C_0402_1005Metric                    23.8288    11.5582   90.0000  top
+C16       4.7uF               C_0402_1005Metric                    17.0870    25.1508    0.0000  top
+C27       0.1uF               C_0402_1005Metric                    23.3800    16.3500  180.0000  top
+C28       0.1uF               C_0402_1005Metric                    27.6868    17.8782   90.0000  top
+D1        HIR19-21C/L11/TR8   LED_0603_1608Metric                  13.9508    13.3492  135.0000  top
+D2        HIR19-21C/L11/TR8   LED_0603_1608Metric                  25.8518    25.1182  -45.0000  top
+J1        A79622-001          OMNETICS_A79622-001                  20.0018    18.7871    0.0000  top
+J3        10129381-904003BLF  PinHeader_2x02_P2.54mm_Vertical       3.0600    20.0400    0.0000  top
+L1        BLM15AX102SN1D      L_0402_1005Metric                    12.8798    19.0552  -90.0000  top
+R1        0                   R_0402_1005Metric                    26.7528    13.4532   45.0000  top
+R2        100                 R_0201_0603Metric                    20.1868    11.3282  180.0000  top
+R3        100                 R_0201_0603Metric                    18.7868    11.3282  180.0000  top
+R4        100                 R_0201_0603Metric                    21.5868    11.3282  180.0000  top
+R5        470                 R_0402_1005Metric                    23.7200    25.2400   90.0000  top
+R6        470                 R_0402_1005Metric                    14.8894    14.2606  -45.0000  top
+R7        2k                  R_0402_1005Metric                    22.1638    21.9132  -90.0000  top
+R8        2k                  R_0402_1005Metric                    21.2018    21.9442  -90.0000  top
+U2        XCL102D383CR-G      TOREX_CL-2025-02_2.5x2.0x1.0         15.7398    23.0442    0.0000  top
+U3        NCP163AFCT330T2G    ONSEMI_567JZ_WLCSP4-0.64x0.64        12.0673    17.7587    0.0000  top
+U4        NCP163AFCT250T2G    ONSEMI_567JZ_WLCSP4-0.64x0.64        17.0323    26.1027  -90.0000  top
+U5        24CW640T-I/CS0668   MICROCHIP_C04-6047_WLCSP4-0.7x0.7    23.6758    23.2482  180.0000  top
+U7        BNO055              LGA-28_5.2x3.8mm_P0.5mm              24.8918    19.8482   90.0000  top
+## End
