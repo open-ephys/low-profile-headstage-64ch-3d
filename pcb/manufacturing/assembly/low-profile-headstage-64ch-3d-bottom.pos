@@ -1,0 +1,9 @@
+### Footprint positions - created on 2026-05-14T21:48:21 ###
+### Printed by KiCad version 10.0.1
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val                  Package                             PosX       PosY       Rot  Side
+C12       10nF                 C_0402_1005Metric                14.3368    12.7282  135.0000  bottom
+J2        DF40C-70DP-0.4V(51)  HIROSE_DF40C70DP04V51            20.0018    19.9982  180.0000  bottom
+U1        RHD2164              INTAN_BGA-100_17x13_9.0x7.0mm    20.0018    13.8982  180.0000  bottom
+## End
